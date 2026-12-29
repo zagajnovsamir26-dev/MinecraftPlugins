@@ -1,0 +1,16 @@
+name: LuckyCasino
+version: 1.0.0
+main: ru.luckycasino.LuckyCasino
+api-version: '1.21'
+author: MultiTool
+description: Красивое казино со ставками x2/x3/x5/x10 и анимацией барабанов.
+
+commands:
+  casino:
+    description: Открыть казино или управлять монетами
+    usage: /casino [balance|bet|give|take|reload]
+
+permissions:
+  luckycasino.admin:
+    description: Админский доступ к казино
+    default: op
