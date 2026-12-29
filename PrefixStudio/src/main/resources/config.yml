@@ -1,0 +1,51 @@
+# ═══════════════════════════════════════════════════════════════
+#  PrefixStudio — настройки плагина
+#  Оформление задаётся в формате MiniMessage, например:
+#  <gradient:#A855F7:#EC4899>текст</gradient>, <bold>жирный</bold>, <#FFAA00>цвет
+# ═══════════════════════════════════════════════════════════════
+
+settings:
+  # Допустимая длина текста префикса (в символах)
+  min-length: 1
+  max-length: 16
+  # Сколько секунд игрок может вводить текст префикса в чат
+  input-timeout-seconds: 60
+  # Показывать префикс в квадратных скобках: [Префикс]
+  brackets: true
+  # Подсказывать новым игрокам про /prefix при входе
+  join-hint: true
+  # Запрещённые слова в тексте префикса (без учёта регистра)
+  blacklist: []
+  #  - "admin"
+  #  - "модер"
+
+chat:
+  # Формат сообщения в чате (MiniMessage).
+  # <prefix> — префикс игрока (если включён и задан)
+  # <player> — ник игрока, <message> — сообщение
+  # Можно писать и по-старому: %prefix%, %player%, %message%.
+  format: "<prefix><white><player> <dark_gray>»</dark_gray> <white><message>"
+
+tablist:
+  # Красивое отображение префикса и ника в таб-листе
+  enabled: true
+  # Строка игрока в таб-листе (MiniMessage).
+  # <prefix> — префикс игрока
+  # <separator> — разделитель (появляется только при включённом префиксе)
+  # <player> — ник игрока (его можно обернуть в градиент или <bold>)
+  entry: "<prefix><separator><gradient:#FFFFFF:#BFD7FF><player></gradient>"
+  # Разделитель между префиксом и ником
+  separator: "<dark_gray> │ </dark_gray>"
+  # Красивая шапка и подвал таб-листа
+  header-footer:
+    enabled: true
+    # Доступны плейсхолдеры <online> и <max>
+    header: "<gradient:#C084FC:#60A5FA><bold>✦ PrefixStudio ✦</bold></gradient>"
+    footer: "<gray>Онлайн: <white><online></white><dark_gray>/</dark_gray><white><max></white></gray>"
+
+# Значения по умолчанию и после кнопки «Сбросить всё»
+defaults:
+  text: ""
+  color: WHITE
+  gradient: NONE
+  font: NORMAL

@@ -1,0 +1,6 @@
+name: BlackShieldTab
+version: '1.0.0'
+main: com.blackshield.tab.BlackShieldTab
+api-version: '26.3'
+author: Black Shield
+description: Тёмная серо-чёрная шапка и подвал таба — название BLACK SHIELD, пинг, TPS, онлайн и аптайм.

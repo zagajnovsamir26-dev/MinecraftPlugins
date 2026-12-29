@@ -1,0 +1,18 @@
+name: PrefixStudio
+version: '1.0.0'
+main: ru.prefixstudio.PrefixStudioPlugin
+api-version: '1.21'
+author: MultiTool
+description: Красивое меню префиксов - текст, цвет, градиент, юникод-шрифты и формат текста.
+commands:
+  prefix:
+    description: Открыть меню настройки префикса
+    usage: /prefix [reload]
+    aliases: [pref, prefixes, prefixmenu]
+permissions:
+  prefixstudio.use:
+    description: Доступ к меню /prefix
+    default: true
+  prefixstudio.admin:
+    description: Перезагрузка настроек PrefixStudio
+    default: op

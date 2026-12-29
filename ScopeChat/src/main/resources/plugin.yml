@@ -1,0 +1,7 @@
+name: ScopeChat
+version: 1.0.0
+main: chat.scope.ScopeChatPlugin
+api-version: "26.3"
+description: Глобальный и локальный чат — сообщение с "!" видно всем, без "!" — только рядом в 30 блоках
+authors: [Safer]
+website: ""

@@ -1,0 +1,16 @@
+﻿name: GreenShieldTab
+version: 1.5.0
+main: ru.greenshield.tab.GreenShieldTab
+api-version: '1.21'
+authors: [Green Shield]
+description: Neat mossy-green TAB header and footer with pixel-font logo, custom icons, TPS, ping and playtime
+commands:
+  gstab:
+    description: Управление Green Shield TAB
+    usage: /gstab reload
+    permission: greenshieldtab.admin
+permissions:
+  greenshieldtab.admin:
+    description: Перезагрузка конфига Green Shield TAB
+    default: op
+

@@ -1,0 +1,30 @@
+# Сообщения PrefixStudio в формате MiniMessage.
+# Примеры тегов: <red>текст</red>, <gradient:#A855F7:#EC4899>текст</gradient>, <bold>жирный</bold>.
+# Перенос строки: <newline>. Свой цвет: <#RRGGBB>текст.
+
+# Префикс, который добавляется перед сообщениями плагина
+prefix: "<gradient:#A855F7:#EC4899>✦ Prefix</gradient> <dark_gray>» <gray>"
+
+no-permission: "<red>У тебя нет прав на это действие.</red>"
+only-player: "<red>Эта команда доступна только игрокам.</red>"
+reloaded: "<green>Настройки PrefixStudio перезагружены.</green>"
+usage: "<gray>Использование: <white>/prefix</white> — открыть меню, <white>/prefix reload</white> — перезагрузить настройки.</gray>"
+
+# Подсказка новому игроку при входе (если у него ещё нет сохранённого префикса)
+join-hint: "<gray>Хочешь красивый префикс? Напиши <white>/prefix</white> — там всё настраивается за минуту.</gray>"
+# Подсказка над хотбаром, пока текст префикса не задан
+menu-hint-no-text: "<yellow>Начни с раздела <white>«Текст префикса»</white> — нажми на бирку в меню.</yellow>"
+
+input-started: "<yellow>Напиши новый префикс в чат <white>(от %min% до %max% символов)</white>.<newline><gray>Цвет, шрифт и эффекты настраиваются в меню. Для отмены напиши <white>отмена</white>.</gray>"
+input-cancelled: "<gray>Ввод префикса отменён.</gray>"
+input-expired: "<red>Время ввода истекло. Открой меню заново командой <white>/prefix</white>.</red>"
+input-too-long: "<red>Слишком длинный префикс: максимум %max% символов.</red>"
+input-too-short: "<red>Префикс слишком короткий: минимум %min% символов.</red>"
+input-forbidden: "<red>Префикс содержит запрещённые символы или слова.</red>"
+input-set: "<green>Префикс установлен: </green>"
+
+reset-done: "<green>Настройки префикса сброшены.</green>"
+random-done: "<green>Случайный стиль применён!</green>"
+toggle-on: "<green>Префикс включён.</green>"
+toggle-off: "<gray>Префикс выключен.</gray>"
+no-text-yet: "<yellow>Сначала установи текст префикса.</yellow>"
